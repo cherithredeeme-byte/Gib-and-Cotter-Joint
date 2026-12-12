@@ -4,6 +4,10 @@
 
 To study the construction and working of a gib and cotter joint and identify its main parts.
 
+NAME:CHERITH REDEEME C 
+
+REG NO:212224250004
+
 **2. Apparatus Required:**
 
 - Gib and cotter joint model
